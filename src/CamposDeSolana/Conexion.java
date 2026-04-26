@@ -8,7 +8,7 @@ public class Conexion {
 
     private static final String URL = "jdbc:postgresql://localhost:5432/campos_solana";
     private static final String USER = "postgres";
-    private static final String PASSWORD = "Cacaroto1234";
+    private static final String PASSWORD = "";
 
     public static Connection getConexion() {
         try {
